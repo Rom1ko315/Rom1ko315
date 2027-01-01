@@ -27,7 +27,7 @@ I work as a team: me and three leading AIs, Claude, GPT and Gemini. To me they a
 
 ### Now
 
-- Laptops keep arriving. Finished repairs go into `viberepair-public`.
+- Finished repairs will go into `viberepair-public`.
 - Most of the work these days happens in projects that are not public yet. A few words about them are below. I plan to update this page more often.
 
 ### What's coming

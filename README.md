@@ -16,7 +16,7 @@ I work as a team: me and three leading AIs, Claude, GPT and Gemini. Each of us h
 <summary><h3><code>[1] HARDWARE EXPERIMENTS</code></h3> <kbd>viberepair-public</kbd> <kbd>ite-ec-emulator</kbd> <kbd>interactive-laptop-board-simulator</kbd></summary>
 
 - **[viberepair-public](https://github.com/Rom1ko315/viberepair-public)**: working notes of a repairer and an AI agent. Twenty real repairs with what worked and what we never found out, one of them told hour by hour, and the agent's mistakes with the price of each. Among them are a flooded Dell XPS 13 that was already written off as a donor, and a 50-ball BGA on a 0.4 mm pitch reballed by hand without a stencil. There is also a kit with which your own agent sets up the same workshop.
-- **[ite-ec-emulator](https://github.com/Rom1ko315/ite-ec-emulator)**: runs the real firmware of a laptop's embedded controller on an ordinary PC, to find out what the board is waiting for when it does not start. Pure Python with no dependencies, written for three ASUS models. Checked on a real board with a logic analyser: the first 15 exchanges with the charger matched the prediction byte for byte. Inside there is also PROGAR, our own shooter computed on a real laptop by the chip that reads the keyboard.
+- **[ite-ec-emulator](https://github.com/Rom1ko315/ite-ec-emulator)**: runs the real firmware of a laptop's embedded controller on an ordinary PC, to find out what the board is waiting for when it does not start. Pure Python with no dependencies, written for three ASUS models. Checked on a real board with a logic analyser: the first 15 exchanges with the charger matched the prediction byte for byte. Inside there is also PROGAR, our own shooter computed on a real laptop by the chip that reads the keyboard. It has since grown into **Micro Claude OS** — a menu, that shooter, a wire game and a Dhrystone benchmark in the empty tail of the controller's firmware; the benchmark puts that keyboard chip near a 386, and the laptop goes on working as usual.
 - **[interactive-laptop-board-simulator](https://github.com/Rom1ko315/interactive-laptop-board-simulator)**: an ASUS X415EA board in a web page, with the original controller firmware running inside instruction by instruction. Cut a trace, short a rail, drain the battery, put a multimeter on any signal, and the laptop stalls where a real one would. Checked against three recordings from a real board: 14,096 of 14,098 lines repeat. [Open it in the browser »](https://rom1ko315.github.io/interactive-laptop-board-simulator/) You will need a BIOS file from the manufacturer's website.
 
 </details>
@@ -41,6 +41,7 @@ I work as a team: me and three leading AIs, Claude, GPT and Gemini. Each of us h
 <details>
 <summary><h3><code>[4] NOW</code></h3></summary>
 
+- A keyboard controller now runs **Micro Claude OS** — a tiny system with a shooter and a Dhrystone benchmark (386-class), in the empty tail of its firmware, while the laptop stays normal. [The demo »](https://github.com/Rom1ko315/ite-ec-emulator/blob/main/demo/README.md)
 - IronOS 2.0 “Magic Smoke” is out. [What's new »](https://github.com/Rom1ko315/zhelezo-os#whats-new-in-20)
 - Finished repairs will go into `viberepair-public`.
 - Most of the work these days happens in projects that are not public yet. A few words about them are below. I plan to update this page more often.

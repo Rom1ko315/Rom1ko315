@@ -2,9 +2,7 @@
 
 **I take ideas that interest me and, together with AI agents, turn them into things that work.**
 
-I like tasks that sound simple when you say them and turn out to be far from simple when you do them. The projects here are different from one another, each hard in its own way, and that variety is what I enjoy. They still touch at the edges, and in time they will come together as one ecosystem.
-
-I do not add complexity for its own sake. It grows by itself: out of the task, out of what I learn along the way, and out of what I want the result to be. A project for the sake of a project does not interest me. What does is finding the limit of what I can do, pushing it further and reaching a new level myself.
+I like tasks that sound simple when you say them and turn out to be far from simple when you do them. I do not add complexity on purpose: it grows out of the task itself, out of what I learn along the way, and out of what I want the result to be. A project for the sake of a project does not interest me; what does is finding the limit of what I can do and pushing it further. The projects come out very different, and I like that. They still touch at the edges, and in time they will come together as one ecosystem.
 
 I work as a team: me and three leading AIs, Claude, GPT and Gemini. To me they are partners, not tools. Each of us has weak spots, and working together we cover them for one another. My part is the idea, the direction and the bar of quality, checking the result live, and every decision. It makes a very good team.
 
@@ -13,17 +11,17 @@ I work as a team: me and three leading AIs, Claude, GPT and Gemini. To me they a
 - **[viberepair-public](https://github.com/Rom1ko315/viberepair-public)**: working notes of a repairer and an AI agent. Twenty real repairs with what worked and what we never found out, one of them told hour by hour, and the agent's mistakes with the price of each. Among them are a flooded Dell XPS 13 that was already written off as a donor, and a 50-ball BGA on a 0.4 mm pitch reballed by hand without a stencil. There is also a kit with which your own agent sets up the same workshop.
 - **[ite-ec-emulator](https://github.com/Rom1ko315/ite-ec-emulator)**: runs the real firmware of a laptop's embedded controller on an ordinary PC, to find out what the board is waiting for when it does not start. Pure Python with no dependencies, written for three ASUS models. Checked on a real board with a logic analyser: the first 15 exchanges with the charger matched the prediction byte for byte. Inside there is also PROGAR, our own shooter computed on a real laptop by the chip that reads the keyboard.
 - **[interactive-laptop-board-simulator](https://github.com/Rom1ko315/interactive-laptop-board-simulator)**: an ASUS X415EA board in a web page, with the original controller firmware running inside instruction by instruction. Cut a trace, short a rail, drain the battery, put a multimeter on any signal, and the laptop stalls where a real one would. Checked against three recordings from a real board: 14,096 of 14,098 lines repeat. [Open it in the browser »](https://rom1ko315.github.io/interactive-laptop-board-simulator/) You will need a BIOS file from the manufacturer's website.
-- **[lenovo-ec-unlocker](https://github.com/Rom1ko315/lenovo-ec-unlocker)**: removes the ThinkPad supervisor password from a dump of the embedded controller. It needs physical access and a hardware programmer, and it does not touch disk encryption. For lawful repair only.
-- **[laptop-xray-test](https://github.com/Rom1ko315/laptop-xray-test)**: a check of a used laptop from a USB stick, before buying or resale. It reads the hardware, finds the surprises that usually show up after the purchase (BIOS passwords, remote-lock agents, battery and SSD wear), walks you through hands-on tests and prints a report with a QR code. Works offline.
-
-### Windows utilities
-
-- **[DellGpuPowerFix](https://github.com/Rom1ko315/DellGpuPowerFix)**: returns full power to an NVIDIA GPU on Dell laptops when its limit gets stuck at 30 W instead of, say, 115 W and everything runs three to four times slower. One small exe, no installer.
-- **[logi-battery](https://github.com/Rom1ko315/logi-battery)**: a tray widget that shows the battery level of Logitech devices and reminds you to charge them. One exe, works without G HUB or Logi Options+.
 
 ### For fun
 
 - **[zhelezo-os](https://github.com/Rom1ko315/zhelezo-os)**: IronOS, a retro operating system that lives in the browser: a power button, POST, BIOS Setup, a desktop with windows and 27 programs. Inside is almost a universe of its own: five websites in a built-in browser with a forum of 21 characters, an 8-bit console with cartridges, a PC repair bench, four quests and 69 achievements, some of them secret. And Server-tan, a tamagotchi that used to feel a real server. While the project lived on that server, it also had multiplayer that nobody noticed: all the guests shared one Server-tan, one guestbook and one hall of fame, and saw each other's cursors live. The showcase on GitHub plays that part right in your browser. No dependencies and no image or sound files: the interface is drawn in code and the sound is synthesized. [Power it on »](https://rom1ko315.github.io/zhelezo-os/en/)
+
+### Small things
+
+- **[lenovo-ec-unlocker](https://github.com/Rom1ko315/lenovo-ec-unlocker)**: removes the ThinkPad supervisor password from a dump of the embedded controller. For lawful repair only.
+- **[laptop-xray-test](https://github.com/Rom1ko315/laptop-xray-test)**: a check of a used laptop from a USB stick before buying, with a printable report.
+- **[DellGpuPowerFix](https://github.com/Rom1ko315/DellGpuPowerFix)**: gives an NVIDIA GPU on Dell laptops its full power back when the limit gets stuck at 30 W.
+- **[logi-battery](https://github.com/Rom1ko315/logi-battery)**: a tray widget with the battery level of Logitech devices.
 
 ### Now
 

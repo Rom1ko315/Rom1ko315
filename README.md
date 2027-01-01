@@ -12,7 +12,7 @@ I work as a team: me and three leading AIs, Claude, GPT and Gemini. Each of us h
 
 <code>&gt; Click a section to open it</code>
 
-<details open>
+<details>
 <summary><h3><code>[1] HARDWARE EXPERIMENTS</code></h3> <kbd>viberepair-public</kbd> <kbd>ite-ec-emulator</kbd> <kbd>interactive-laptop-board-simulator</kbd></summary>
 
 - **[viberepair-public](https://github.com/Rom1ko315/viberepair-public)**: working notes of a repairer and an AI agent. Twenty real repairs with what worked and what we never found out, one of them told hour by hour, and the agent's mistakes with the price of each. Among them are a flooded Dell XPS 13 that was already written off as a donor, and a 50-ball BGA on a 0.4 mm pitch reballed by hand without a stencil. There is also a kit with which your own agent sets up the same workshop.

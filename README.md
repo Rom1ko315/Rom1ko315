@@ -2,9 +2,9 @@
 
 **I take ideas that interest me and, together with AI agents, turn them into things that work.**
 
-I like tasks that sound simple when you say them and turn out to be far from simple when you do them. I do not add complexity on purpose: it grows out of the task itself, out of what I learn along the way, and out of what I want the result to be. A project for the sake of a project does not interest me; what does is finding the limit of what I can do and pushing it further. The projects come out very different, and I like that. They still touch at the edges, and in time they will come together as one ecosystem.
+I like tasks that sound simple when you say them and turn out to be far from simple when you do them. The projects come out very different, and I like that. They still touch at the edges, and in time they will come together as one ecosystem.
 
-I work as a team: me and three leading AIs, Claude, GPT and Gemini. Each of us has weak spots, and working together we cover them for one another. My part is the idea, the direction and the bar of quality, checking the result live, and every decision. It makes a very good team.
+I work as a team: me and three leading AIs, Claude, GPT and Gemini. Each of us has weak spots, and working together we cover them for one another.
 
 ### Laptop repair
 

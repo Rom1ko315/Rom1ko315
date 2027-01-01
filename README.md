@@ -38,13 +38,16 @@ I work as a team: me and three leading AIs, Claude, GPT and Gemini. Each of us h
 
 </details>
 
-> **Now**
->
-> - Finished repairs will go into `viberepair-public`.
-> - Most of the work these days happens in projects that are not public yet. A few words about them are below. I plan to update this page more often.
+<details>
+<summary><h3><code>[4] NOW</code></h3></summary>
+
+- Finished repairs will go into `viberepair-public`.
+- Most of the work these days happens in projects that are not public yet. A few words about them are below. I plan to update this page more often.
+
+</details>
 
 <details>
-<summary><h3><code>[4] WHAT'S COMING</code></h3> <kbd>Subtitle Tutor</kbd> <kbd>IronOS</kbd> <kbd>ytdb</kbd> <kbd>Horo</kbd></summary>
+<summary><h3><code>[5] WHAT'S COMING</code></h3> <kbd>Subtitle Tutor</kbd> <kbd>IronOS</kbd> <kbd>ytdb</kbd> <kbd>Horo</kbd></summary>
 
 Not public yet. No dates; the details stay for the releases.
 
